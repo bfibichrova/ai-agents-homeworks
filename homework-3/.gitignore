@@ -1,0 +1,13 @@
+# environment & secrets
+.env
+
+# database
+candidates.db
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo

@@ -1,0 +1,22 @@
+Jan Novák
+jan.novak@email.cz | +420 777 123 456 | Praha, Česká republika
+
+PROFIL
+Senior Python vývojář s 6 lety zkušeností v oblasti backend vývoje a datových pipeline.
+
+ZKUŠENOSTI
+Senior Python Developer — Škoda Auto, Mladá Boleslav (2021–dosud)
+- Vývoj interních datových nástrojů a REST API
+- Vedení týmu 3 vývojářů
+
+Backend Developer — Avast, Praha (2019–2021)
+- Microservices architektura, CI/CD pipelines
+
+DOVEDNOSTI
+Python, FastAPI, PostgreSQL, Docker, Kubernetes, Redis, Git
+
+JAZYKY
+Čeština (rodilý mluvčí), Angličtina (C1), Němčina (B1)
+
+VZDĚLÁNÍ
+Ing. Informační systémy — VŠE Praha, 2019

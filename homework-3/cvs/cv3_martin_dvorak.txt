@@ -1,0 +1,21 @@
+Martin Dvořák
+m.dvorak@protonmail.com | Ostrava
+
+Data Scientist se zaměřením na NLP a strojové učení, 4 roky praxe.
+
+ZKUŠENOSTI
+Data Scientist — Česká spořitelna, Praha (2022–dosud)
+- Vývoj modelů pro detekci podvodů (AUC 0.97)
+- MLflow, Databricks, Apache Spark
+
+NLP Engineer — Seznam.cz, Praha (2020–2022)
+- Trénink a nasazení modelů pro analýzu sentimentu
+
+DOVEDNOSTI
+Python, PyTorch, scikit-learn, SQL, Spark, MLflow, Hugging Face
+
+JAZYKY
+Čeština (rodilý mluvčí), Angličtina (C2)
+
+VZDĚLÁNÍ
+Mgr. Matematická statistika — Karlova univerzita Praha, 2020

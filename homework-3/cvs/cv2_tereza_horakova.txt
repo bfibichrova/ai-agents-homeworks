@@ -1,0 +1,18 @@
+Tereza Horáková
+tereza.horakova@gmail.com | +420 603 987 654 | Brno
+
+Čerstvá absolventka hledající první pozici ve webovém vývoji.
+
+ZKUŠENOSTI
+Frontend Developer stáž — Kiwi.com, Brno (01/2024–06/2024)
+- Vývoj UI komponent v React a TypeScript
+- Spolupráce s UX designéry na redesignu zákaznického portálu
+
+DOVEDNOSTI
+HTML, CSS, JavaScript, TypeScript, React, Git, Figma
+
+JAZYKY
+Čeština (rodilý mluvčí), Angličtina (B2)
+
+VZDĚLÁNÍ
+Bc. Informatika — Masarykova univerzita Brno, 2024

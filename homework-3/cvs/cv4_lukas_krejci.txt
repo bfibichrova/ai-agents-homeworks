@@ -1,0 +1,20 @@
+Lukas Krejci | lukas.krejci@outlook.com | +420 724 555 111 | Praha nebo remote
+
+DevOps / Platform Engineer, 8 let zkušeností s cloud infrastrukturou.
+
+POZICE
+Senior DevOps Engineer — Productboard (2021–dosud)
+Platform Engineer — Oracle Czech (2018–2021)
+Sysadmin — T-Mobile CZ (2016–2018)
+
+TECHNOLOGIE
+AWS, Terraform, Kubernetes, Helm, ArgoCD, GitHub Actions, Prometheus, Grafana, Python, Bash
+
+CERTIFIKACE
+AWS Solutions Architect Professional, CKA (Certified Kubernetes Administrator)
+
+JAZYKY
+Čeština, Angličtina (C1)
+
+VZDĚLÁNÍ
+Bc. Počítačové sítě — ČVUT Praha, 2016
